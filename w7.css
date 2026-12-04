@@ -1,0 +1,79 @@
+/*Bikram Tamang*/
+/*Basic setting*/
+body{
+    margin: 0;
+    font-family: Arial,sans-serif;
+    background-color: #f4f1ea;
+    color: #333333;
+}
+/*Hero SEction*/
+.hero{
+    background-color: #163a35;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+.hero h1{
+    font-size: 40px;
+}
+hero p{
+    font-size: 18px;
+}
+.hero img{
+    width: 80%;
+    max-width: 600px;
+    border-radius: 15px;
+}
+.hero a{
+    display: block;
+    background-color: #e9b872;
+    color: #163a35;
+    text-decoration: none;
+    padding: 12px;
+    margin: 20px auto;
+    width: 150px;
+    border-radius: 10px;
+}
+/*General Section*/
+.section{
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 15px;
+}
+/*Heading*/
+h2{
+    color:#163a35;
+}
+/*Lists*/
+li{
+    margin: 10px;
+}
+/*Table*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+    border: 1px solid#cccccc;
+    padding: 12px;
+    text-align: left;
+}
+th{
+    background-color: #163a35;
+    color: white;
+}
+/*Form*/
+input,textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid#cccccc;
+    border-radius: 5px;
+}
+input[type="submit"]{
+    background-color: #163a35;
+    color: white;
+    cursor: pointer;
+}
